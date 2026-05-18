@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --blue: #3a76f0;
+  --blue-dark: #1a56c4;
+  --blue-light: #e8eeff;
+  --text: #0f1629;
+  --text-mid: #3d4466;
+  --text-soft: #7b82aa;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Sora', sans-serif;
+  background: #fff;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50%       { transform: translateY(-10px) rotate(-3deg); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0px) rotate(3deg); }
+  50%       { transform: translateY(-14px) rotate(3deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.fade-up   { animation: fadeUp 0.7s 0.00s ease both; }
+.fade-up-1 { animation: fadeUp 0.7s 0.15s ease both; }
+.fade-up-2 { animation: fadeUp 0.7s 0.30s ease both; }
+.fade-up-3 { animation: fadeUp 0.7s 0.45s ease both; }
+.fade-up-4 { animation: fadeUp 0.7s 0.60s ease both; }
+
+.phone-float  { animation: float  4s ease-in-out infinite; }
+.phone-float2 { animation: float2 4s 0.8s ease-in-out infinite; }
+
+.pulse { animation: pulse 1.5s infinite; }
